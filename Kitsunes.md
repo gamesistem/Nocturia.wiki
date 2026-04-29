@@ -1,4 +1,4 @@
-# Kitsune
+# Kitsunes
 > Prós:
 > ・Velocidade de movimento aumentada (Speed I permanente) 
 > ・Resistência a fogo de 25% a 50% e bônus de dano em magias de fogo.
