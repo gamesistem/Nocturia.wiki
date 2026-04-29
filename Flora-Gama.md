@@ -16,5 +16,7 @@
 > Deusa Da Vitória
 
 # Artes:
-<img width="848" height="848" alt="image" src="https://github.com/user-attachments/assets/e379fdc5-dedc-48f7-be3f-ad62659ef5ad" />
+<img width="848" height="848" alt="image" src="https://github.com/user-attachments/assets/e379fdc5-dedc-48f7-be3f-ad62659ef5ad" /> 
+<img width="651" height="1302" alt="image" src="https://github.com/user-attachments/assets/edbc7e7f-596b-4312-9c5e-d8d062250a24" />
+
 
