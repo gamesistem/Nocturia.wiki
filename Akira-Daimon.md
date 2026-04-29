@@ -1,5 +1,5 @@
 # Akira Daimon
-### A muito tempo atrás existia um dragão quieto que ajudava todos, sem se importar se eram do bem ou do mal. Ele buscava se redimir por ter participado de várias guerras, onde matou milhares e destruiu tudo ao seu redor.
+**A muito tempo atrás existia um dragão quieto que ajudava todos, sem se importar se eram do bem ou do mal. Ele buscava se redimir por ter participado de várias guerras, onde matou milhares e destruiu tudo ao seu redor.**
 
 **Mesmo tentando mudar, os deuses não esqueceram seu passado, Guardas divinos o capturaram e o selaram dentro de uma prisão em uma montanha. A cada 100 anos, levavam uma oferenda apenas para restaurar sua mana e mantê-lo vivo, prolongando sua punição.**
 
