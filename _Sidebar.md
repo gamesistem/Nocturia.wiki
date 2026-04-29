@@ -5,6 +5,8 @@
 >
 > Wiki Oficial Do Império
 
+### [Página Inicial](https://github.com/gamesistem/Floravia/wiki)
+
 ### Personagens:
 - [Akira Daimon](https://github.com/gamesistem/Floravia/wiki/Akira-Daimon)
 - [Flora Gama](https://github.com/gamesistem/Floravia/wiki/Flora-Gama)
