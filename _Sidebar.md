@@ -18,8 +18,8 @@
 - [Humanos](https://github.com/gamesistem/Floravia/wiki/Humanos)
 ### Objetos:
 - N/A
-## Eventos:
+### Eventos:
 - N/A
-## Reinos Aliados:
+### Reinos Aliados:
 - N/A
 
