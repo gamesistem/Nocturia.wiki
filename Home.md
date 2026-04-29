@@ -1,6 +1,6 @@
 # Wiki Oficial de lores de Floravía!!!
-## Todos os Direitos reservados aos autores das respectivas lores aqui adicionadas!!!
-### Floravía © 2025 | Gamesistem © 2025
+**Todos os Direitos reservados aos autores das respectivas lores aqui adicionadas!!!**
+**Floravía © 2025 | Gamesistem © 2025**
 
 ***
 
