@@ -19,4 +19,7 @@
 ### Objetos:
 - N/A
 ## Eventos:
+- N/A
+## Reinos Aliados:
+- N/A
 
