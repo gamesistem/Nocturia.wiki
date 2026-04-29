@@ -20,6 +20,6 @@
 - N/A
 ### Eventos:
 - N/A
-### Reinos Aliados:
+### Outros Reinos:
 - N/A
 
