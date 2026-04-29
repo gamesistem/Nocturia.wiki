@@ -4,3 +4,17 @@
 > Floravía Imperial
 >
 > Wiki Oficial Do Império
+
+### Personagens:
+- [Akira Daimon](https://github.com/gamesistem/Floravia/wiki/Akira-Daimon)
+- [Flora Gama](https://github.com/gamesistem/Floravia/wiki/Flora-Gama)
+- [Kevaleun Gama](https://github.com/gamesistem/Floravia/wiki/Kevaleun-Gama)
+- [Mizu Kingster](https://github.com/gamesistem/Floravia/wiki/Mizu-Kingster)
+### Raças:
+- [Kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes)
+- [Gigantes](https://github.com/gamesistem/Floravia/wiki/Gigantes)
+- [Humanos](https://github.com/gamesistem/Floravia/wiki/Humanos)
+### Objetos:
+- N/A
+## Eventos:
+
