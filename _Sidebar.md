@@ -12,6 +12,7 @@
 - [Flora Gama](https://github.com/gamesistem/Floravia/wiki/Flora-Gama)
 - [Kevaleun Gama](https://github.com/gamesistem/Floravia/wiki/Kevaleun-Gama)
 - [Mizu Kingster](https://github.com/gamesistem/Floravia/wiki/Mizu-Kingster)
+- [Kony](https://github.com/gamesistem/Floravia/wiki/Kony)
 ### Raças:
 - [Kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes)
 - [Gigantes](https://github.com/gamesistem/Floravia/wiki/Gigantes)
