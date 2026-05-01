@@ -1,6 +1,5 @@
 # Wiki Oficial de Floravía!!!
-**Todos os Direitos reservados aos autores das respectivas lores aqui adicionadas!!!**
-**Floravía © 2025 | Gamesistem © 2025**
+**Você poderá ver informações de bestiários, lores de personagens, informações de raças e etc**
 
 ***
 
