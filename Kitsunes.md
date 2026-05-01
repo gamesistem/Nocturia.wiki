@@ -1,17 +1,11 @@
 # Kitsunes
-> Prós:
-> ・Velocidade de movimento aumentada (Speed I permanente) 
-> ・Resistência a fogo de 25% a 50% e bônus de dano em magias de fogo.
-> 
-> Contras:
-> ・A barra de fome desce mais rápido quando você usa muitas magias.
-> ・Você recebe 15% a mais de dano de ataques físicos pesados
-> HealthBar: 10x
-> Mana: 280
-> 
-> # História
-> ・são seres místico-espirituais do folclore japonês, conhecidos por sua inteligência, longa vida e poderes mágicos, incluindo a capacidade de assumir forma humana, geralmente de mulheres bonitas. Quanto mais caudas até nove mais velhas, sábias e poderosas são. Podem ser mensageiras benevolentes da divindade Inari ou trapaceiras malévolas.
-> 
-> # Skills ativa
-> Kitsunebi - Ao usar essa habilidade, se você atacar um inimigo, esferas voam nele causando dano de queimadura e explosão mágica.
-> Colldown: 450s
+> A muito tempo atrás quando os primeiros humanos estavam se originando... surgiram as kitsunes, seres com poderes em sua maioria flamejantes
+elas surgiram apartír do poder do fogo, algumas variantes do fogo das almas. as kitsunes em sua maioria convivem com os humanos e possuem um poder mágico avassalador
+
+
+
+# Vestiário
+<img width="336" height="575" alt="image" src="https://github.com/user-attachments/assets/c941e8ec-55a1-4211-b53e-718b144df5e7" />
+<img width="240" height="459" alt="image" src="https://github.com/user-attachments/assets/d149a828-e61c-4a23-b3c4-9636a18a0ad7" />
+<img width="259" height="480" alt="image" src="https://github.com/user-attachments/assets/178e43f0-6695-493d-8ec4-89724f2acc0c" />
+
