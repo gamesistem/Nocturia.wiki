@@ -1,10 +1,36 @@
-# Wiki Oficial de Floravía!!!
-**Você poderá ver informações de bestiários, lores de personagens, informações de raças e etc**
+# Wiki De AurionMC
+*Wiki by Gamesistem © 2026*
+**AurionMC © 2026 | Gamesistem © 2026**
 
-**Novas Informações sempre! wiki 100% Atualizada**
+**Este projeto não está afiliado a mojang ou a microsoft. todos os direitos reservados**
 
 ***
 
-### Aviso
-*Para Adicionar sua lore aqui, abra ticket no discord de floravía:* **https://discord.gg/p4nbENj3kH**
-<img width="536" height="224" alt="floravía" src="https://github.com/user-attachments/assets/d0a3c362-fbd0-41c7-b5b9-590e85c6570c" />
+# AurionMC
+
+> 🐰 **multiplas raças**
+> 
+> 🔧  **Itens novos**
+> 
+> 📖  **Missões para você se desafiar**
+> 
+> 🌲 **Variedade de biomas**
+> 
+> ⚔️  **Chefes e mobs novos**
+> 
+> 🌐  **Servidor 24h online**
+> 
+> 🎮 **Java & Bedrock**
+> 
+> 🏹 **Reinos feito por membros**
+> 
+> 🎉 **Eventos exclusivos do nosso servidor**
+>
+> 🤵 **Suporte 24hs**
+> 
+> 🫂  **Ótima comunidade**
+
+*E ai aventureiro está disposto a se aventurar no mundo de Aurion MC?!*
+
+**[Entrar no Discord de AurionMC](https://discord.gg/M9VFGvxFS9)**
+
