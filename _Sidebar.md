@@ -16,6 +16,7 @@
 - [Kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes)
 - [Gigantes](https://github.com/gamesistem/Floravia/wiki/Gigantes)
 - [Humanos](https://github.com/gamesistem/Floravia/wiki/Humanos)
+- [Onis](https://github.com/gamesistem/Floravia/wiki/Onis)
 ### Objetos:
 - N/A
 ### Eventos:
