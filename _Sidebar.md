@@ -18,6 +18,7 @@
 - [Humanos](https://github.com/gamesistem/Floravia/wiki/Humanos)
 - [Onis](https://github.com/gamesistem/Floravia/wiki/Onis)
 - [Mortos-Vivos](https://github.com/gamesistem/Floravia/wiki/Mortos-Vivos)
+- [Enderianos](https://github.com/gamesistem/Floravia/wiki/Enderianos)
 ### Objetos:
 - N/A
 ### Eventos:
