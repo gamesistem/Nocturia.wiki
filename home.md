@@ -1,6 +1,8 @@
 # Wiki Oficial de Floravía!!!
 **Você poderá ver informações de bestiários, lores de personagens, informações de raças e etc**
 
+**Novas Informações sempre! wiki 100% Atualizada**
+
 ***
 
 ### Aviso
