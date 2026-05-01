@@ -8,11 +8,9 @@
 ### [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
 
 ### Personagens:
-- [Akira Daimon](https://github.com/gamesistem/Floravia/wiki/Akira-Daimon)
 - [Flora Gama](https://github.com/gamesistem/Floravia/wiki/Flora-Gama)
 - [Kevaleun Gama](https://github.com/gamesistem/Floravia/wiki/Kevaleun-Gama)
 - [Mizu Kingster](https://github.com/gamesistem/Floravia/wiki/Mizu-Kingster)
-- [Kony](https://github.com/gamesistem/Floravia/wiki/Kony)
 - [Gilgamesh](https://github.com/gamesistem/Floravia/wiki/gilgamesh)
 ### Raças:
 - [Kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes)
