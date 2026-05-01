@@ -21,7 +21,7 @@
 - [Enderianos](https://github.com/gamesistem/Floravia/wiki/Enderianos)
 - [Aliens](https://github.com/gamesistem/Floravia/wiki/Aliens)
 ### Objetos:
-- N/A
+- [Dinas-Dwr](https://github.com/gamesistem/Floravia/wiki/Dinas%E2%80%90Dwr)
 ### Eventos:
 - N/A
 ### Outros Reinos:
