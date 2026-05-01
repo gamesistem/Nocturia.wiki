@@ -19,6 +19,7 @@
 - [Onis](https://github.com/gamesistem/Floravia/wiki/Onis)
 - [Mortos-Vivos](https://github.com/gamesistem/Floravia/wiki/Mortos-Vivos)
 - [Enderianos](https://github.com/gamesistem/Floravia/wiki/Enderianos)
+- [Aliens](https://github.com/gamesistem/Floravia/wiki/Aliens)
 ### Objetos:
 - N/A
 ### Eventos:
