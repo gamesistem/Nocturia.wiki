@@ -24,6 +24,7 @@
 - [Aliens](https://github.com/gamesistem/Floravia/wiki/Aliens)
 - [Ghouls](https://github.com/gamesistem/Floravia/wiki/Ghouls)
 - [Celestiais](https://github.com/gamesistem/Floravia/wiki/Celestiais)
+- [Shadows](https://github.com/gamesistem/Floravia/wiki/Shadow's)
 ### Objetos:
 - [Dinas-Dwr](https://github.com/gamesistem/Floravia/wiki/Dinas%E2%80%90Dwr)
 ### Eventos:
