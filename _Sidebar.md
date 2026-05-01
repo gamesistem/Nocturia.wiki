@@ -4,8 +4,8 @@
 > Floravía Imperial
 >
 > Wiki Oficial Do Império
-
-### [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
+### Main 
+- [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
 
 ### Personagens:
 - [Flora Gama](https://github.com/gamesistem/Floravia/wiki/Flora-Gama)
