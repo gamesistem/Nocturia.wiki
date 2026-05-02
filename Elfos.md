@@ -9,7 +9,7 @@
 
 - Elfos Corrompidos 
 
-> Durante a guerra entre as sombras e os humanos e elfos, alguns dos elfos acabaram se voltando pro lado das sombras e se tornaram uma raça corrompida seguindo Nix a Deusa da Escuridão.
+> Durante a guerra entre as sombras e os humanos e elfos, alguns dos elfos acabaram se voltando pro lado das sombras e se tornaram uma raça corrompida seguindo o Rei Demônio.
 
 
 
