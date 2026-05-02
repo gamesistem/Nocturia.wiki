@@ -3,9 +3,14 @@
 
 - Elfos (Comuns)
 
-> A muito tempo atrás 
+> A muito tempo atrás graças as bençãos da deusa ceris, humanos especiais acabaram evoluindo e se tornando criaturas com uma conexão com a magia absurdamente, assim nascendo a raça elfíca.
+> 
+> A muito tempo os humanos e os elfos entraram em uma guerra lado a lado contra as sombras que chegaram ao mundo superior, eles conseguiram vencer e enfraquecer os mesmos.  
 
 - Elfos Corrompidos 
+
+> Durante a guerra entre as sombras e os humanos e elfos, alguns dos elfos acabaram se voltando pro lado das sombras e se tornaram uma raça corrompida seguindo Nix a Deusa da Escuridão.
+
 
 
 # Vestiário
