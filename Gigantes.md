@@ -1,17 +1,8 @@
 # Gigantes
-> Prós:
-> ・Possuem uma força avassaladora quebrando defesas
-> ・Tem uma incrivel resistencia a golpes e ataques
+> De adaptabilidades humanas, eles conseguiram evoluir para uma raça gigantesca, mais fortes, porém lentos
+sua resistência absurda os fizeram obter o feito de derrotar um exército de 10.000 dracônicos em uma quantidade de 100 gigantes.
 > 
-> Contras:
-> ・Possuem lentidão 2 por causa de seu peço. 
-> ・Sua altura é potente, não possuindo meios de passar por portas.
-> HealthBar: 22
-> Mana: 50
-> 
-> # História
-> ・Gigantes são uma raça ancestral de proporções colossais, presentes desde os tempos antigos. Dotados de força imensa, vagam pelo mundo em busca de alimento e da companhia de seus iguais, deixando marcas profundas por onde passam.
-> 
-> # Skills ativa
-> Pisoteio - Ao utilizar essa skill, o espaço ao redor começar a tremer e causar lentidão as pessoas proximas.
-> Colldown: 350s
+> Os gigantes a muito tempo são aliados humanos porém não se dão bem com as kitsunes devido a delicadeza das mesmas e a força bruta dos mesmos.
+
+# Vestiário
+<img width="336" height="504" alt="image" src="https://github.com/user-attachments/assets/f055f1ef-db1f-40d8-8a11-d49ba0e848d6" />
