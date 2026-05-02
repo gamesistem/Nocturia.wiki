@@ -4,8 +4,7 @@
 porém eram os mais capazes, com uma determinação incrível, suas forças de vontade os fazem serem muito poderosos.
 Humanos tem fama de se adaptar em literalmente qualquer lugar.
 >
->É dito que durante uma briga com os elfos, os humanos conseguiram criar estratégias e aproveitaram o ambiente para os derrotar.
-
+> Durante a batalha entre elfos, humanos contra as sombras, os humanos foram os responsáveis por mais da metade das estratégias para derrotar as sombras.
 
 # Vestiário
 <img width="336" height="336" alt="image" src="https://github.com/user-attachments/assets/11d7b09e-8491-44d7-a3de-058b3e26cba2" />
