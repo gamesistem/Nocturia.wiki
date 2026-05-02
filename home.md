@@ -1,5 +1,6 @@
 # Wiki De AurionMC
 *Wiki by Gamesistem © 2026*
+
 **AurionMC © 2026 | Gamesistem © 2026**
 
 **Este projeto não está afiliado a mojang ou a microsoft. todos os direitos reservados**
