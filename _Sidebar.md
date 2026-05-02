@@ -8,7 +8,7 @@
 - [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
 
 ### Personagens:
-- N/A
+- [Deusa dos Elfos](https://github.com/gamesistem/Floravia/wiki/Deusa-Dos-Elfos)
 ### Raças:
 - [Kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes)
 - [Gigantes](https://github.com/gamesistem/Floravia/wiki/Gigantes)
