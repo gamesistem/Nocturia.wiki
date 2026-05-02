@@ -1,6 +1,9 @@
 # Kitsunes
 > A muito tempo atrás quando os primeiros humanos estavam se originando... surgiram as kitsunes, seres com poderes em sua maioria flamejantes
 elas surgiram apartír do poder do fogo, algumas variantes do fogo das almas. as kitsunes em sua maioria convivem com os humanos e possuem um poder mágico avassalador
+>
+> Kitsunes não foram muito participativas nas guerras entre raças, porém durante o tempo em que a humanidade esteve se estabelecendo,
+as mesmas atuaram como guias e mentoras da humanidade.
 
 
 
