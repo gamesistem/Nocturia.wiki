@@ -2,7 +2,8 @@
 ## Variantes
 
 - Elfos (Comuns)
-A muito tempo atrás
+
+> A muito tempo atrás 
 
 - Elfos Corrompidos 
 
