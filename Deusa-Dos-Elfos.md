@@ -1,4 +1,4 @@
-# Deusa Circe
+# Deusa dos Elfos
 
 > A muito tempo atrás quando o mundo está em formação uma grande deusa acabou abençoando uma parcela da raça humana com uma quantidade de poder mágico grandioso, permitindo que os elfos tivessem acesso a uma vasta reserva de mana.
 > 
