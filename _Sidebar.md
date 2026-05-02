@@ -21,6 +21,7 @@
 - [Celestiais](https://github.com/gamesistem/Floravia/wiki/Celestiais)
 - [Shadows](https://github.com/gamesistem/Floravia/wiki/Shadow's)
 - [Pesadelos](https://github.com/gamesistem/Floravia/wiki/Pesadelos-(Ra%C3%A7a))
+- [Elfos](https://github.com/gamesistem/Floravia/wiki/Elfos)
 ### Objetos:
 - N/A
 ### Eventos:
