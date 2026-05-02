@@ -1,9 +1,9 @@
 # AurionMC
 > Copyright 2026 © Gamesistem 
 >
-> Floravía Imperial
+> Servidor de RP/RPG Bedrock e Java
 >
-> Wiki Oficial Do Império
+> Wiki de AurionMC
 ### Main 
 - [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
 
