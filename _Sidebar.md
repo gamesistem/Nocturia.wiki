@@ -8,10 +8,7 @@
 - [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
 
 ### Personagens:
-- [Flora Gama](https://github.com/gamesistem/Floravia/wiki/Flora-Gama)
-- [Kevaleun Gama](https://github.com/gamesistem/Floravia/wiki/Kevaleun-Gama)
-- [Mizu Kingster](https://github.com/gamesistem/Floravia/wiki/Mizu-Kingster)
-- [Gilgamesh](https://github.com/gamesistem/Floravia/wiki/gilgamesh)
+- N/A
 ### Raças:
 - [Kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes)
 - [Gigantes](https://github.com/gamesistem/Floravia/wiki/Gigantes)
@@ -25,7 +22,7 @@
 - [Shadows](https://github.com/gamesistem/Floravia/wiki/Shadow's)
 - [Pesadelos](https://github.com/gamesistem/Floravia/wiki/Pesadelos-(Ra%C3%A7a))
 ### Objetos:
-- [Dinas-Dwr](https://github.com/gamesistem/Floravia/wiki/Dinas%E2%80%90Dwr)
+- N/A
 ### Eventos:
 - N/A
 ### Reinos:
