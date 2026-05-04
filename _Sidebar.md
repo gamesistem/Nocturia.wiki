@@ -25,6 +25,7 @@
 - [Myconids](https://github.com/gamesistem/Floravia/wiki/Myconids)
 - [Anões](https://github.com/gamesistem/Floravia/wiki/An%C3%B5es)
 - [Felinos](https://github.com/gamesistem/Floravia/wiki/Felinos)
+- [Orcs](https://github.com/gamesistem/Floravia/wiki/Orcs)
 ### Objetos:
 - N/A
 ### Eventos:
