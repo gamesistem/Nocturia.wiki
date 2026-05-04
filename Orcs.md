@@ -1,8 +1,8 @@
 # Orcs
 > 
-> 
-> 
-> 
+> A muito tempo quando os onis e os humanos se encontraram, alguns acabaram se apaixonando e geraram os orcs, naturalmente são apaixonados
+> por ouro e se tornaram viciados nele, alguns os chama de parentes dos pligins por isso. 
+> Os orcs são parentes distantes dos piglins e por isso tendem a se dar bem.
 > 
 
 # Vestiário
