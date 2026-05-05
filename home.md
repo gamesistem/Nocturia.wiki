@@ -1,5 +1,5 @@
 # Wiki De AurionMC
-*Wiki by Gamesistem © 2026*
+
 
 **AurionMC © 2026 | Gamesistem © 2026**
 
