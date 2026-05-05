@@ -6,6 +6,7 @@
 > Wiki de AurionMC
 ### Main 
 - [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
+- [Minecraft](https://github.com/gamesistem/Floravia/wiki/Minecraft)
 
 ### Personagens:
 - [Deusa dos Elfos](https://github.com/gamesistem/Floravia/wiki/Deusa-Dos-Elfos)
