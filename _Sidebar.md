@@ -39,7 +39,7 @@
 - [Tritões](https://github.com/gamesistem/Floravia/wiki/Trit%C3%B5es)
 - [Goblins](https://github.com/gamesistem/Floravia/wiki/Goblins)
 ### Objetos:
-- N/A
+- [Cometa Astral](https://github.com/gamesistem/AurionMC/wiki/Cometa-Astral)
 ### Eventos:
 - N/A
 ### Reinos:
