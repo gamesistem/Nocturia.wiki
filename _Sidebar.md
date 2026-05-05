@@ -28,6 +28,7 @@
 - [Felinos](https://github.com/gamesistem/Floravia/wiki/Felinos)
 - [Orcs](https://github.com/gamesistem/Floravia/wiki/Orcs)
 - [Sereias](https://github.com/gamesistem/Floravia/wiki/Sereias)
+- [Dryads](https://github.com/gamesistem/Floravia/wiki/Dryads)
 ### Objetos:
 - N/A
 ### Eventos:
