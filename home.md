@@ -35,3 +35,5 @@
 
 **[Entrar no Discord de AurionMC](https://discord.gg/M9VFGvxFS9)**
 
+
+<img width="484" height="768" alt="image-4 (1)" src="https://github.com/user-attachments/assets/344e7e5d-b68b-4d0d-9bcd-cc1ab3390f59" />
