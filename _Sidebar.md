@@ -37,6 +37,7 @@
 - [Caninos](https://github.com/gamesistem/Floravia/wiki/Caninos)
 - [Slimes](https://github.com/gamesistem/Floravia/wiki/Slime)
 - [Tritões](https://github.com/gamesistem/Floravia/wiki/Trit%C3%B5es)
+- [Goblins](https://github.com/gamesistem/Floravia/wiki/Goblins)
 ### Objetos:
 - N/A
 ### Eventos:
