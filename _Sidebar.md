@@ -27,6 +27,7 @@
 - [Anões](https://github.com/gamesistem/Floravia/wiki/An%C3%B5es)
 - [Felinos](https://github.com/gamesistem/Floravia/wiki/Felinos)
 - [Orcs](https://github.com/gamesistem/Floravia/wiki/Orcs)
+- [Sereias](https://github.com/gamesistem/Floravia/wiki/Sereias)
 ### Objetos:
 - N/A
 ### Eventos:
