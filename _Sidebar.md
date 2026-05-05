@@ -44,4 +44,5 @@
 - N/A
 ### Reinos:
 - N/A
-
+### Classe:
+- N/A
