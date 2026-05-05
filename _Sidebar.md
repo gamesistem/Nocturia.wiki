@@ -35,6 +35,7 @@
 - [Vampíricos](https://github.com/gamesistem/Floravia/wiki/Vamp%C3%ADricos)
 - [Nagaris](https://github.com/gamesistem/Floravia/wiki/Nagaris-(Nagas))
 - [Caninos](https://github.com/gamesistem/Floravia/wiki/Caninos)
+- [Slimes](https://github.com/gamesistem/Floravia/wiki/Slime)
 ### Objetos:
 - N/A
 ### Eventos:
