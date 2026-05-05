@@ -34,6 +34,7 @@
 - [Golem](https://github.com/gamesistem/Floravia/wiki/Golem)
 - [Vampíricos](https://github.com/gamesistem/Floravia/wiki/Vamp%C3%ADricos)
 - [Nagaris](https://github.com/gamesistem/Floravia/wiki/Nagaris-(Nagas))
+- [Caninos](https://github.com/gamesistem/Floravia/wiki/Caninos)
 ### Objetos:
 - N/A
 ### Eventos:
