@@ -7,6 +7,7 @@
 ### Main 
 - [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
 - [Minecraft](https://github.com/gamesistem/Floravia/wiki/Minecraft)
+- [Créditos](https://github.com/gamesistem/Floravia/wiki/Cr%C3%A9ditos)
 
 ### Personagens:
 - [Deusa dos Elfos](https://github.com/gamesistem/Floravia/wiki/Deusa-Dos-Elfos)
