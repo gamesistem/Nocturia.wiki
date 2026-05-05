@@ -1,5 +1,5 @@
 # Caninos
-> Sendo parentes das famosas kitsunes só que ao invés da delicadeza eles tem uma brutalidade absurda
+> Sendo parentes das famosas [kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes) só que ao invés da delicadeza eles tem uma brutalidade absurda
 > são uma raça puramente animal 
 >
 > Durante a lua de sangue, a mesma que afeta os [Vampíricos](https://github.com/gamesistem/Floravia/wiki/Vamp%C3%ADricos), os caninos se tornam mais e mais agressivos é dito que os mesmos entram em pseudo estado Berserker.
