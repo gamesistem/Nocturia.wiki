@@ -32,6 +32,7 @@
 - [Sereias](https://github.com/gamesistem/Floravia/wiki/Sereias)
 - [Dryads](https://github.com/gamesistem/Floravia/wiki/Dryads)
 - [Golem](https://github.com/gamesistem/Floravia/wiki/Golem)
+- [Vampíricos](https://github.com/gamesistem/Floravia/wiki/Vamp%C3%ADricos)
 ### Objetos:
 - N/A
 ### Eventos:
