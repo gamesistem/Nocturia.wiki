@@ -39,6 +39,7 @@
 - [Slimes](https://github.com/gamesistem/Floravia/wiki/Slime)
 - [Tritões](https://github.com/gamesistem/Floravia/wiki/Trit%C3%B5es)
 - [Goblins](https://github.com/gamesistem/Floravia/wiki/Goblins)
+- [Draconídeos](https://github.com/gamesistem/AurionMC/wiki/Dracon%C3%ADdeos)
 ### Objetos:
 - [Cometa Astral](https://github.com/gamesistem/AurionMC/wiki/Cometa-Astral)
 ### Eventos:
