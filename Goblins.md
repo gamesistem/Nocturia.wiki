@@ -1,5 +1,5 @@
 # Goblins
-> Filhos de anões e Nagaris, eles são ágeis e "fortes" mas perdem a inteligência em troca de suas outras virtudes.
+> Filhos de anões e Onis, eles são ágeis e "fortes" mas perdem a inteligência em troca de suas outras virtudes.
 >
 > Os goblins são praticamente indênticos aos seus compatriotas: os [Anões](https://github.com/gamesistem/Floravia/wiki/An%C3%B5es),
 >
