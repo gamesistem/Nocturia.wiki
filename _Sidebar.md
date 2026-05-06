@@ -25,7 +25,7 @@
 - [Aliens](https://github.com/gamesistem/Floravia/wiki/Aliens)
 - [Ghouls](https://github.com/gamesistem/Floravia/wiki/Ghouls)
 - [Celestiais](https://github.com/gamesistem/Floravia/wiki/Celestiais)
-- [Shadows](https://github.com/gamesistem/Floravia/wiki/Shadow's)
+- [Shadows](https://github.com/gamesistem/Floravia/wiki/Shadows)
 - [Pesadelos](https://github.com/gamesistem/Floravia/wiki/Pesadelos-(Ra%C3%A7a))
 - [Elfos](https://github.com/gamesistem/Floravia/wiki/Elfos)
 - [Myconids](https://github.com/gamesistem/Floravia/wiki/Myconids)
