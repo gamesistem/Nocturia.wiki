@@ -14,6 +14,7 @@
 ### Raças:
 - [Dragões](https://github.com/gamesistem/AurionMC/wiki/Drag%C3%B5es)
 - [Deuses](https://github.com/gamesistem/Floravia/wiki/Deuses)
+- [Fadas](https://github.com/gamesistem/AurionMC/wiki/Fadas)
 - [Kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes)
 - [Gigantes](https://github.com/gamesistem/Floravia/wiki/Gigantes)
 - [Humanos](https://github.com/gamesistem/Floravia/wiki/Humanos)
