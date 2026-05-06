@@ -1,5 +1,5 @@
 ***
-# Equipe:
+# Equipe Lore:
 > - [Dono] @heyaoluar
 > - @floragama
 > - @yuritwoas_46590
