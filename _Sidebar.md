@@ -5,7 +5,7 @@
 >
 > Wiki de AurionMC
 ### Main 
-- [Página Inicial](https://github.com/gamesistem/Floravia/wiki/)
+- [Página Inicial](https://github.com/gamesistem/Floravia/wiki/main)
 - [Minecraft](https://github.com/gamesistem/Floravia/wiki/Minecraft)
 - [Créditos](https://github.com/gamesistem/Floravia/wiki/Cr%C3%A9ditos)
 
