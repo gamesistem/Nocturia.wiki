@@ -12,6 +12,7 @@
 ### Personagens:
 - [Deusa dos Elfos](https://github.com/gamesistem/Floravia/wiki/Deusa-Dos-Elfos)
 - [Rainha de Floravía](https://github.com/gamesistem/AurionMC/wiki/Flora-Gama/)
+- [Deusa dos Humanos](https://github.com/gamesistem/AurionMC/wiki/Deusa-Anthropos)
 ### Raças:
 - [Dragões](https://github.com/gamesistem/AurionMC/wiki/Drag%C3%B5es)
 - [Deuses](https://github.com/gamesistem/Floravia/wiki/Deuses)
