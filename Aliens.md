@@ -13,4 +13,4 @@
 # Habilidades
 > -N/A
 # Galeria
-<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/cd25d432-66ff-4036-a24b-e61f2e5b0e63" />
+> <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/cd25d432-66ff-4036-a24b-e61f2e5b0e63" />
