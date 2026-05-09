@@ -1,7 +1,7 @@
 # Kitsunes
 > HealthBar: 10x
 >
-> Mana: 180
+> Mana: 750
 # Prós:
 > - N/A
 # Contras:
