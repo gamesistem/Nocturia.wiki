@@ -25,7 +25,5 @@ as mesmas atuaram como guias e mentoras da humanidade.
 > Colldown: 450s
 >
 # Vestiário
-> <img width="336" height="575" alt="image" src="https://github.com/user-attachments/assets/c941e8ec-55a1-4211-b53e-718b144df5e7" />
-> <img width="240" height="459" alt="image" src="https://github.com/user-attachments/assets/d149a828-e61c-4a23-b3c4-9636a18a0ad7" />
 > <img width="259" height="480" alt="image" src="https://github.com/user-attachments/assets/178e43f0-6695-493d-8ec4-89724f2acc0c" />
 
