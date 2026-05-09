@@ -3,9 +3,9 @@
 >
 > Mana: 500
 # Prós
-> -Adaptação Absurda
+> N/A
 # Contras
-> -Fragilidade contra doenças e criações desenfreadas.
+> -N/A
 # Lore
 > Quando o mundo foi criado pelos deuses, surgiram eles... a raça mais neutra e básica de todas, sem poderes muito especiais, mana mediana
 porém eram os mais capazes, com uma determinação incrível, suas forças de vontade os fazem serem muito poderosos.
