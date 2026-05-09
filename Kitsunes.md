@@ -1,23 +1,27 @@
 # Kitsunes
+>
+# Prós:
+> ・Velocidade de movimento aumentada (Speed I permanente) 
+>
+> ・Resistência a fogo de 25% a 50% e bônus de dano em magias de fogo.
+> 
+# Contras:
+> ・A barra de fome desce mais rápido quando você usa muitas magias.
+>
+> ・Você recebe 15% a mais de dano de ataques físicos pesados
+# HealthBar: 10x
+> Mana: 180
+# Lore
 > A muito tempo atrás quando os primeiros humanos estavam se originando... surgiram as kitsunes, seres com poderes em sua maioria flamejantes
 elas surgiram apartír do poder do fogo, algumas variantes do fogo das almas. as kitsunes em sua maioria convivem com os humanos e possuem um poder mágico avassalador
 >
 > Kitsunes não foram muito participativas nas guerras entre raças, porém durante o tempo em que a humanidade esteve se estabelecendo,
 as mesmas atuaram como guias e mentoras da humanidade.
 >
-> # Skills ativa
+# Skills ativa
 > Kitsunebi - Ao usar essa habilidade, se você atacar um inimigo, esferas voam nele causando dano de queimadura e explosão mágica.
-> Colldown: 450s
 >
-> # Prós:
-> ・Velocidade de movimento aumentada (Speed I permanente) 
-> ・Resistência a fogo de 25% a 50% e bônus de dano em magias de fogo.
-> 
-> # Contras:
-> ・A barra de fome desce mais rápido quando você usa muitas magias.
-> ・Você recebe 15% a mais de dano de ataques físicos pesados
-> HealthBar: 10x
-> Mana: 180
+> Colldown: 450s
 >
 # Vestiário
 <img width="336" height="575" alt="image" src="https://github.com/user-attachments/assets/c941e8ec-55a1-4211-b53e-718b144df5e7" />
