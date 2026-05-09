@@ -11,8 +11,8 @@
 # Habilidades
 > -N/A
 # Galeria
-<img width="179" height="281" alt="image" src="https://github.com/user-attachments/assets/55d91d5f-a7c8-422b-a236-cb52a0afb803" />
-<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/000854df-c262-438c-b7ae-36f7303c788f" />
+> <img width="179" height="281" alt="image" src="https://github.com/user-attachments/assets/55d91d5f-a7c8-422b-a236-cb52a0afb803" />
+> <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/000854df-c262-438c-b7ae-36f7303c788f" />
 
 
 
