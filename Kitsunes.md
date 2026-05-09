@@ -9,7 +9,7 @@
 > ・A barra de fome desce mais rápido quando você usa muitas magias.
 >
 > ・Você recebe 15% a mais de dano de ataques físicos pesados
-# HealthBar: 10x
+> HealthBar: 10x
 > Mana: 180
 # Lore
 > A muito tempo atrás quando os primeiros humanos estavam se originando... surgiram as kitsunes, seres com poderes em sua maioria flamejantes
