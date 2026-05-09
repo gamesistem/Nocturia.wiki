@@ -4,7 +4,21 @@ elas surgiram apartír do poder do fogo, algumas variantes do fogo das almas. as
 >
 > Kitsunes não foram muito participativas nas guerras entre raças, porém durante o tempo em que a humanidade esteve se estabelecendo,
 as mesmas atuaram como guias e mentoras da humanidade.
-
+>
+> # Skills ativa
+> Kitsunebi - Ao usar essa habilidade, se você atacar um inimigo, esferas voam nele causando dano de queimadura e explosão mágica.
+> Colldown: 450s
+>
+> # Prós:
+> ・Velocidade de movimento aumentada (Speed I permanente) 
+> ・Resistência a fogo de 25% a 50% e bônus de dano em magias de fogo.
+> 
+> # Contras:
+> ・A barra de fome desce mais rápido quando você usa muitas magias.
+> ・Você recebe 15% a mais de dano de ataques físicos pesados
+> HealthBar: 10x
+> Mana: 180
+>
 # Vestiário
 <img width="336" height="575" alt="image" src="https://github.com/user-attachments/assets/c941e8ec-55a1-4211-b53e-718b144df5e7" />
 <img width="240" height="459" alt="image" src="https://github.com/user-attachments/assets/d149a828-e61c-4a23-b3c4-9636a18a0ad7" />
