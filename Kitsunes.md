@@ -18,9 +18,8 @@ elas surgiram apartír do poder do fogo, algumas variantes do fogo das almas. as
 > Kitsunes não foram muito participativas nas guerras entre raças, porém durante o tempo em que a humanidade esteve se estabelecendo,
 as mesmas atuaram como guias e mentoras da humanidade.
 >
-# Skills ativa
-> Kitsunebi - Ao usar essa habilidade, se você atacar um inimigo, esferas voam nele causando dano de queimadura e explosão mágica.
->
+# Habilidades
+> N/A
 > Colldown: 450s
 # Vestiário
 > <img width="259" height="480" alt="image" src="https://github.com/user-attachments/assets/178e43f0-6695-493d-8ec4-89724f2acc0c" />
