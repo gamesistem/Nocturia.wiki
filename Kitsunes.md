@@ -2,7 +2,6 @@
 > HealthBar: 10x
 >
 > Mana: 180
-
 # Prós:
 > ・Velocidade de movimento aumentada (Speed I permanente) 
 >
@@ -23,7 +22,6 @@ as mesmas atuaram como guias e mentoras da humanidade.
 > Kitsunebi - Ao usar essa habilidade, se você atacar um inimigo, esferas voam nele causando dano de queimadura e explosão mágica.
 >
 > Colldown: 450s
->
 # Vestiário
-> <img width="259" height="480" alt="image" src="https://github.com/user-attachments/assets/178e43f0-6695-493d-8ec4-89724f2acc0c" />
+<img width="259" height="480" alt="image" src="https://github.com/user-attachments/assets/178e43f0-6695-493d-8ec4-89724f2acc0c" />
 
