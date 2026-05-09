@@ -1,5 +1,8 @@
 # Kitsunes
+> HealthBar: 10x
 >
+> Mana: 180
+
 # Prós:
 > ・Velocidade de movimento aumentada (Speed I permanente) 
 >
@@ -9,8 +12,6 @@
 > ・A barra de fome desce mais rápido quando você usa muitas magias.
 >
 > ・Você recebe 15% a mais de dano de ataques físicos pesados
-> HealthBar: 10x
-> Mana: 180
 # Lore
 > A muito tempo atrás quando os primeiros humanos estavam se originando... surgiram as kitsunes, seres com poderes em sua maioria flamejantes
 elas surgiram apartír do poder do fogo, algumas variantes do fogo das almas. as kitsunes em sua maioria convivem com os humanos e possuem um poder mágico avassalador
