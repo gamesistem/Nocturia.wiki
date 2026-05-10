@@ -3,13 +3,13 @@
 >
 > -Mana: 200
 # Prós
-> -Força aprimorada
->
-> -Resistência aprimorada a armas físicas
+> 
+> - N/A
+> 
 # Contras
-> -Lentidão
->
-> -Fraqueza a ataques mágicos
+> 
+> - N/A
+> 
 # Lore
 > De adaptabilidades humanas, eles conseguiram evoluir para uma raça gigantesca, mais fortes, porém lentos
 sua resistência absurda os fizeram obter o feito de derrotar um exército de 10.000 dracônicos em uma quantidade de 100 gigantes.
