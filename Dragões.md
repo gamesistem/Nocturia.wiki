@@ -11,7 +11,7 @@
 # Lore
 > A raça mais forte, porém não se tem registros de nem um dragão vivo ainda.
 Acredita-se que estejam extintos.
-> É dito que alguns reinos são protegidos por dragões mas tendem a ser apenas reinos que tenham draconídeos e não Dragões de verdade. (Ver Draconídeos)
+> É dito que alguns reinos são protegidos por dragões mas tendem a ser apenas reinos que tenham draconídeos e não Dragões de verdade. (Ver [Draconídeos](https://github.com/gamesistem/AurionMC/wiki/Dracon%C3%ADdeos))
 >
 # Habilidades
 > -N/A
