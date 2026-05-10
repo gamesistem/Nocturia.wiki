@@ -1,4 +1,12 @@
-# Caninos
+# Nagaris
+> -Healthbar: 20
+>
+> -Mana: 500
+# Prós
+> -N/A
+# Contras
+> -N/A
+# Lore
 > Sendo parentes das famosas [kitsunes](https://github.com/gamesistem/Floravia/wiki/Kitsunes) só que ao invés da delicadeza eles tem uma brutalidade absurda
 > são uma raça puramente animal 
 >
@@ -6,7 +14,8 @@
 >
 > Caninos se fingem de humanos durante o dia e demonstram uma força aprimorada durante a noite, frequentemente são vistos como do lado Demoníaco porém alguns são nobres guerreiros que lutam ao lado das outras raças. 
 >
+# Habilidades
+> -N/A
+# Galeria
+> <img width="172" height="294" alt="image" src="https://github.com/user-attachments/assets/a333d1f6-8368-4403-88d7-0d1dfb059ba1" />
 
-# Vestiário
-
-<img width="172" height="294" alt="image" src="https://github.com/user-attachments/assets/a333d1f6-8368-4403-88d7-0d1dfb059ba1" />
