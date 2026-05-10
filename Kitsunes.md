@@ -14,7 +14,7 @@ elas surgiram apartír do poder do fogo, algumas variantes do fogo das almas. as
 as mesmas atuaram como guias e mentoras da humanidade.
 >
 # Habilidades
-> N/A
+> - N/A
 # Vestiário
 > <img width="259" height="480" alt="image" src="https://github.com/user-attachments/assets/178e43f0-6695-493d-8ec4-89724f2acc0c" />
 
