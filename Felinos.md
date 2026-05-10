@@ -1,5 +1,5 @@
 # Felinos
-> -Healthbar: 10
+> -Healthbar: 5
 >
 > -Mana: 250
 # Prós
