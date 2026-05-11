@@ -2,6 +2,8 @@
 > -Healthbar: 5
 >
 > -Mana: 250
+> 
+> [Não Selecionável]
 # Prós
 > -N/A
 # Contras
