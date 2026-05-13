@@ -11,6 +11,6 @@
 >
 > Muitos Onis marcaram a história do mundo inferior, não se sabe como, mas os onis escaparam do nether e vieram ao mundo superior, mas acredita-se que estavam fugindo de um "Monstro" muito poderoso.
 # Habilidades
-> -N/A
+> - Botão direito em jogador causa náuseas por 30 seg nele.
 # Galeria
 > <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/e38c43a8-6e50-4fee-9ef5-8868c22ef0e6" />
