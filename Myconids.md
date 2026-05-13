@@ -1,5 +1,6 @@
 # Myconids
 > -Healthbar: 5
+>
 > -Mana: 250
 # Prós
 > - Arbustos de bagas doces não causam dano.
