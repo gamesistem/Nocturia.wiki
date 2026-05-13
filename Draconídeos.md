@@ -1,7 +1,7 @@
 # Draconídeos
-> -Healthbar: 8
+> - Healthbar: 12
 >
-> -Mana: 150
+> - Mana: 150
 # Prós
 > - Pele oferece proteção natural sem armadura.
 >
