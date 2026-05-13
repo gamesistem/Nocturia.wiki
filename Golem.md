@@ -3,9 +3,15 @@
 >
 > -Mana: 100
 # Prós
-> -N/A
+> - Três quarteirões de altura.
+>
+> - Pele oferece proteção natural sem armadura.
+> 
+> - Quebra pedras naturais sem picareta.
 # Contras
-> -N/A
+> - Mãos grandes tornam flechas lentas e imprecisas.
+>
+> - Água causa dano ao longo do tempo.
 # Lore
 > Os golem foram criados apartir dos fragmentos do cometa astral, é dito que quando um fragmento do cometa astral tem sua energia liberada ele pode conceder um tipo de força vital a alguns tipos de maquinas e os fazendo criar semi-consciência.
 > 
@@ -14,7 +20,7 @@
 > 
 > 
 # Habilidades
-> -N/A
+> - Sacrifica saúde para criar explosão a cada 15 segundos.
 # Galeria
 > <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/152a2972-645a-408f-8581-51d4add35b8b" />
 > <img width="280" height="280" alt="image" src="https://github.com/user-attachments/assets/60bd9d88-43c1-464d-b7f5-4b4bf00d6958" />
