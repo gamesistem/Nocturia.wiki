@@ -3,9 +3,20 @@
 >
 > -Mana: 200
 # Prós
-> -N/A
+> - Três quarteirões de altura.
+> 
+> - Não é atacado por saqueadores.
+> 
+> - Armadura de ouro indestrutível e tão forte quanto diamante.
+>
+> - Armas de ouro indestrutíveis e muito mais fortes.
+>
+> - Piglins não atacam.
+>
 # Contras
-> -N/A
+> - Cansa muito mais rápido; precisa comer mais.
+>
+> - Sofre dano de poções.
 # Lore
 > 
 > A muito tempo quando os onis e os humanos se encontraram, alguns acabaram se apaixonando e geraram os orcs, naturalmente são apaixonados
