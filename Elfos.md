@@ -3,9 +3,15 @@
 >
 > -Mana: 800
 # Prós
-> -N/A
+> - Flechas causam muito menos dano.
+>
+> - Flechas 3× mais rápidas.
 # Contras
-> -N/A
+> - Sofre mais dano ao cair e colidir com blocos.
+>
+> - Não pode usar armadura mais pesada que cota de malha.
+# Habilidades
+> - Potencializa efeitos de poções aplicadas a flechas.
 # Lore
 - Elfos (Comuns)
 
@@ -16,8 +22,7 @@
 - Elfos Corrompidos 
 
 > Durante a guerra entre as sombras e os humanos e elfos, alguns dos elfos acabaram se voltando pro lado das sombras e se tornaram uma raça corrompida seguindo o Rei Demônio.
-# Habilidades
-> -N/A
+
 # Galeria
 > <img width="366" height="500" alt="image" src="https://github.com/user-attachments/assets/6e618d95-8356-4872-b29c-138a22065f32" />
 > <img width="366" height="559" alt="image" src="https://github.com/user-attachments/assets/bc5aa00a-6bae-4853-b722-4d51c06b236c" />
