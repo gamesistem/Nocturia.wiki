@@ -2,9 +2,17 @@
 > -Healthbar: 15
 > -Mana: 500
 # Prós
-> -N/A
+> - Saqueadores são aliados; aldeões desgostam.
+> 
+> - Imune ao efeito Murchar.
+>
+> - Anda sobre lava; mais rápido na lava.
 # Contras
-> -N/A
+> - Ataques mais fortes, porém com tempo de recarga maior.
+>
+> - Água causa dano ao longo do tempo.
+>
+> - Sofre mais dano de Golpe Divino.
 # Lore
 > A muito tempo atrás quando os demônios se misturaram com os orcs, acabaram gerando os ONIs, criaturas monstruosas e humanoides, os orcs
 > eram violentos, sanguinários, eles possuem uma força sobre-humana além de uma regeneração absurda, porém como descendentes de demônios, os mesmos são fracos contra a luz do sol e possuem uma fome insaciavel, eles tendem a gostar de montanhas e vales, locais aonde pode caçar e se esconder, são predadores naturais dos humanos em alguns casos.
