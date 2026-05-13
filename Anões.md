@@ -3,9 +3,15 @@
 >
 > -Mana: 250
 # Prós
-> -N/A
+> - Apenas um quarteirão de altura.
+>
+> - Rendimento muito maior de minérios ao minerar.
+>
+> - Mineração muito mais rápida que humanos.
 # Contras
-> -N/A
+> - Teto baixo por tempo prolongado enfraquece e deixa lento.
+>
+> - Não pode usar armadura mais pesada que cota de malha.
 # Lore
 > Quando os humanos começaram a se aventurar pelas cavernas em busca de recursos, alguns deles acabaram encontrando um mineral raro que emitia uma luz verde, o metal os fizeram ficar doentes e com o tempo os fizeram ficar menores, do tamanho de uma criança.
 > Os anões ganharam habilidades incríveis, se conectando as minas e sendo capaz de minerar recursos de forma absurdamente rápida.
