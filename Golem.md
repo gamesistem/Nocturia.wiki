@@ -1,7 +1,7 @@
 # Golem
-> -Healthbar: 25
+> - Healthbar: 25
 >
-> -Mana: 100
+> - Mana: 100
 # Prós
 > - Três quarteirões de altura.
 >
