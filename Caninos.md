@@ -1,4 +1,4 @@
-# Nagaris
+# Caninas
 > - Healthbar: 20
 >
 > - Mana: 500
