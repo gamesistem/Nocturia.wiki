@@ -45,7 +45,7 @@
 - [Draconídeos](https://github.com/gamesistem/Nocturia/wiki/Dracon%C3%ADdeos)
 ### Objetos:
 - [Cometa Astral](https://github.com/gamesistem/Nocturia/wiki/Cometa-Astral)
-- [Discord](https://github.com/gamesistem/Nocturia/wiki/Nocturia-Discord)
+- [Discord](https://github.com/gamesistem/Nocturia/wiki/Discord)
 ### Eventos:
 - N/A
 ### Classes:
