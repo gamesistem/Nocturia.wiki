@@ -49,3 +49,5 @@
 - N/A
 ### Classes:
 - N/A
+### Betas:
+- [Discord](https://github.com/gamesistem/Nocturia/wiki/Nocturia-Discord)
