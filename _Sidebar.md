@@ -8,6 +8,7 @@
 - [Página Inicial](https://github.com/gamesistem/Nocturia/wiki/Home)
 - [Minecraft](https://github.com/gamesistem/Nocturia/wiki/Minecraft)
 - [Créditos](https://github.com/gamesistem/Nocturia/wiki/Cr%C3%A9ditos)
+- [Discord](https://github.com/gamesistem/Nocturia/wiki/Discord)
 
 ### Personagens:
 - [Deusa dos Elfos](https://github.com/gamesistem/Nocturia/wiki/Deusa-Dos-Elfos)
@@ -45,7 +46,6 @@
 - [Draconídeos](https://github.com/gamesistem/Nocturia/wiki/Dracon%C3%ADdeos)
 ### Objetos:
 - [Cometa Astral](https://github.com/gamesistem/Nocturia/wiki/Cometa-Astral)
-- [Discord](https://github.com/gamesistem/Nocturia/wiki/Discord)
 ### Eventos:
 - N/A
 ### Classes:
