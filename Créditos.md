@@ -1,12 +1,8 @@
 ***
 # Equipe Lore:
-> - [Dono] @heyaoluar
-> - @floragama
-> - @yuritwoas_46590
-> - @naaleexs
-> - @nhkay_
-> - @hstarln
-> - @decalll_
+> - [Dono] Nymbus
+> - [Chefona da Equipe de Lore] Flora (a mesma de floravía ???)
+> - [Sub Chefe] Moonstarzs
 ***
 
 
